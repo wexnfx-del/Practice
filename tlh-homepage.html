@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TLH Auto Repair | Roseville Auto Repair Shop - 830 Atlantic St</title>
+    <meta name="description" content="TLH Auto Repair - Roseville auto repair at 830 Atlantic St. Rated 4.8 by 112 Google reviewers. Open Tue-Sun 9-5. Call (916) 771-0887.">
+    <style>
+        :root {
+            --bg: #f5f6f7;
+            --ink: #15181c;
+            --mute: #5a616b;
+            --brand: #16202b;
+            --accent: #d7262e;
+            --onbrand: #f5f6f7;
+            --line: #d8dbe0;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: "Inter", system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--ink);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--brand);
+            color: var(--onbrand);
+            padding: 1rem 1.25rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem 1.25rem;
+            border-bottom: 3px solid var(--accent);
+        }
+        header p { margin: 0; font-weight: 700; letter-spacing: 0.02em; }
+        .btn {
+            background-color: var(--accent);
+            color: #ffffff;
+            padding: 0.9rem 1.75rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            min-height: 44px;
+        }
+        .btn.ghost {
+            background-color: transparent;
+            border: 2px solid var(--onbrand);
+            color: var(--onbrand);
+        }
+        header .btn { margin-left: auto; padding: 0.75rem 1.5rem; }
+        .hero {
+            padding: clamp(2.5rem, 8vw, 5rem) 1.25rem;
+            background-color: var(--brand);
+            color: var(--onbrand);
+        }
+        .hero h1 {
+            margin: 0 0 1rem;
+            font-size: clamp(2rem, 6vw + 1rem, 3.25rem);
+            line-height: 1.15;
+            max-width: 22ch;
+        }
+        .hero p { max-width: 55ch; opacity: 0.92; }
+        .cta-row { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+        .trust {
+            background-color: #ffffff;
+            border-bottom: 1px solid var(--line);
+            padding: 1rem 1.25rem;
+        }
+        .trust ul {
+            list-style: none;
+            margin: 0 auto;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            gap: 0.5rem 2rem;
+            font-weight: 700;
+            color: var(--brand);
+        }
+        section { padding: clamp(2.5rem, 6vw, 4rem) 1.25rem; }
+        .wrap { max-width: 1100px; margin: 0 auto; }
+        h2 { margin: 0 0 1.5rem; color: var(--brand); }
+        .grid {
+            display: grid;
+            gap: 1.25rem;
+            grid-template-columns: 1fr;
+        }
+        @media (min-width: 650px) {
+            .grid { grid-template-columns: 1fr 1fr 1fr; }
+            .visit-grid { grid-template-columns: 1fr 1fr; }
+        }
+        .card {
+            background-color: #ffffff;
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        .card h3 { margin: 0 0 0.5rem; color: var(--brand); }
+        .card p { margin: 0; color: var(--mute); }
+        .note { font-size: 0.9rem; color: var(--mute); margin-top: 1rem; }
+        .why {
+            background-color: var(--brand);
+            color: var(--onbrand);
+        }
+        .why h2 { color: var(--onbrand); }
+        .why p { max-width: 60ch; opacity: 0.92; }
+        table.hours { border-collapse: collapse; width: 100%; max-width: 360px; }
+        table.hours td { padding: 0.35rem 0; border-bottom: 1px solid var(--line); }
+        table.hours td:last-child { text-align: right; font-weight: 700; }
+        .closed { color: var(--accent); }
+        .contact {
+            background-color: #ffffff;
+            border-top: 1px solid var(--line);
+            text-align: center;
+        }
+        .contact .cta-row { justify-content: center; }
+        .contact .btn.ghost { border-color: var(--brand); color: var(--brand); }
+        footer {
+            background-color: var(--brand);
+            color: var(--onbrand);
+            padding: 2rem 1.25rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        footer p { margin: 0.25rem 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <p>TLH Auto Repair</p>
+        <a class="btn" href="tel:+19167710887">Call the shop</a>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Roseville's 4.8-star auto shop, open six days a week.</h1>
+            <p>TLH Auto Repair is a neighborhood repair shop at 830 Atlantic St in Roseville. 112 Google reviewers rate it 4.8 out of 5. Call ahead, tell us what your car is doing, and get a straight answer on what it needs.</p>
+            <p class="cta-row">
+                <a class="btn" href="tel:+19167710887">Call (916) 771-0887</a>
+                <a class="btn ghost" href="https://maps.google.com/?cid=15499304460061856185">Get directions</a>
+            </p>
+        </section>
+
+        <div class="trust" aria-label="At a glance">
+            <ul>
+                <li>4.8 stars on Google</li>
+                <li>112 reviews</li>
+                <li>Open Tue-Sun, 9-5</li>
+                <li>830 Atlantic St, Roseville</li>
+            </ul>
+        </div>
+
+        <section aria-labelledby="services-heading">
+            <div class="wrap">
+                <h2 id="services-heading">Services</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Diagnostics</h3>
+                        <p>Check engine light, strange noises, or something that just feels off. We find the cause before we quote the fix.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Brakes and suspension</h3>
+                        <p>Pads, rotors, and the parts that keep the ride steady, done right the first time.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Maintenance</h3>
+                        <p>Oil changes, fluids, and scheduled service that keeps small problems from turning into big ones.</p>
+                    </article>
+                </div>
+                <p class="note">Placeholder service list. Confirm the real services with the shop before this page is ever shown to them.</p>
+            </div>
+        </section>
+
+        <section class="why" aria-labelledby="why-heading">
+            <div class="wrap">
+                <h2 id="why-heading">Why Roseville drivers keep coming back</h2>
+                <p>A 4.8 rating across 112 reviews doesn't happen by accident. It comes from honest quotes, work that holds up, and a shop that picks up the phone. Until now, most people found TLH by word of mouth. This page is the front door that reputation has earned.</p>
+            </div>
+        </section>
+
+        <section aria-labelledby="visit-heading">
+            <div class="wrap">
+                <h2 id="visit-heading">Hours and location</h2>
+                <div class="grid visit-grid">
+                    <div>
+                        <table class="hours">
+                            <tr><td>Monday</td><td class="closed">Closed</td></tr>
+                            <tr><td>Tuesday</td><td>9:00 AM - 5:00 PM</td></tr>
+                            <tr><td>Wednesday</td><td>9:00 AM - 5:00 PM</td></tr>
+                            <tr><td>Thursday</td><td>9:00 AM - 5:00 PM</td></tr>
+                            <tr><td>Friday</td><td>9:00 AM - 5:00 PM</td></tr>
+                            <tr><td>Saturday</td><td>9:00 AM - 5:00 PM</td></tr>
+                            <tr><td>Sunday</td><td>9:00 AM - 5:00 PM</td></tr>
+                        </table>
+                        <p class="note">Hours from the shop's Google listing. Confirm with the shop.</p>
+                    </div>
+                    <div>
+                        <p><strong>TLH Auto Repair</strong><br>830 Atlantic St<br>Roseville, CA 95678</p>
+                        <p><a class="btn" href="https://maps.google.com/?cid=15499304460061856185">Open in Google Maps</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" aria-labelledby="contact-heading">
+            <div class="wrap">
+                <h2 id="contact-heading">Car acting up? Call the shop.</h2>
+                <p>The fastest way to get on the schedule is one phone call.</p>
+                <p class="cta-row">
+                    <a class="btn" href="tel:+19167710887">Call (916) 771-0887</a>
+                    <a class="btn ghost" href="https://maps.google.com/?cid=15499304460061856185">Get directions</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TLH Auto Repair. 830 Atlantic St, Roseville, CA 95678</p>
+        <p>Site concept - practice build, not affiliated with the business.</p>
+    </footer>
+</body>
+</html>
